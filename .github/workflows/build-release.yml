@@ -46,6 +46,7 @@ jobs:
         |----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
         | Xiaomi Redmi K20 Pro | raphael | 4.14 | MIUI 12.5 | 11 | AnyKernel3 | BakaSU | ✅ | ❌ | ❌ | ❌ |
         | Xiaomi Redmi K20 Pro | raphael | 4.14 | HyperOS 4.0 | 17 | AnyKernel3 | BakaSU | ✅ | ❌ | ❌ | ❌ |
+        | Xiaomi Redmi K20 Pro (Droidspaces) | raphael | 4.14 | HyperOS 4.0 | 17 | AnyKernel3 | BakaSU | ✅ | ❌ | ❌ | ❌ |
 
         <!--
         Devices below are supported upstream but are not built by this fork.
