@@ -134,6 +134,13 @@ jobs:
     uses: ./.github/workflows/build-redmi-k20pro-hyperos-a17-zundamon.yml
     secrets: inherit
 
+  build-redmi-k20pro-hyperos-a17-zundamon-droidspaces:
+    name: "Xiaomi Redmi K20 Pro (HyperOS 4.0 A17, Droidspaces)"
+    strategy:
+      fail-fast: true
+    uses: ./.github/workflows/build-redmi-k20pro-hyperos-a17-zundamon-droidspaces.yml
+    secrets: inherit
+
   # build-redmi-note7-aosp-a15:
   #   name: "Xiaomi Redmi Note 7 (AOSP Based A15)"
   #   strategy:
