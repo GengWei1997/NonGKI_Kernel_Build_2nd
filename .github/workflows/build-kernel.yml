@@ -134,6 +134,13 @@ jobs:
     uses: ./.github/workflows/build-redmi-k20pro-lineageos24-a17.yml
     secrets: inherit
 
+  build-redmi-k20pro-lineageos24-a17-droidspaces:
+    name: "Xiaomi Redmi K20 Pro (LineageOS 24.0 A17, Droidspaces)"
+    strategy:
+      fail-fast: true
+    uses: ./.github/workflows/build-redmi-k20pro-lineageos24-a17-droidspaces.yml
+    secrets: inherit
+
   build-redmi-k20pro-hyperos-a17-zundamon:
     name: "Xiaomi Redmi K20 Pro (HyperOS 4.0 A17)"
     strategy:
